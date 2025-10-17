@@ -1,0 +1,3 @@
+App ID = 9S7uruWz
+Client ID (Consumer Key) = dj0yJmk9WGVZSFJ2Nk1ZTk1tJmQ9WVdrOU9WTTNkWEoxVjNvbWNHbzlNQT09JnM9Y29uc3VtZXJzZWNyZXQmc3Y9MCZ4PWE5
+Client Secret (Consumer Secret) = 12ba9b98efdb6b5f6fa347deaf53f18f3430536b
